@@ -1,1 +1,1 @@
-[My portfolio, IDK](https://gdfaler.github.io/)
+Were you really looking for some kind of **hardcore** project here?
