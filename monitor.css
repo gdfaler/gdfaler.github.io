@@ -1,0 +1,80 @@
+.hw-app{display:grid;grid-template-columns:23% 77%;height:100%;color:white;background:#141414;letter-spacing:-.025em;font:400 2.38cqw/1.17 var(--type);--hw-tone:#eee;font-variant-numeric:tabular-nums;border-radius:inherit}
+.hw-app b{font-weight:600}
+.hw-app button{cursor:pointer;white-space:nowrap}
+.hw-app button:focus-visible,.hw-app input:focus-visible{outline:1.5px solid white;outline-offset:-1px}
+.hw-app button:disabled{cursor:default}
+.hw-rail{display:flex;flex-direction:column;padding:0 1cqw;background:var(--surface);box-shadow:inset -1px 0 #ffffff13}
+.hw-lights{display:flex;align-items:center;height:8.25cqw;gap:1.12cqw;padding-left:1.9cqw}
+.hw-lights i{display:block;width:2cqw;height:2cqw;border-radius:50%;background:#aaa}
+.hw-lights i:nth-child(2){background:#777}
+.hw-lights i:nth-child(3){background:#515151}
+.hw-label{color:#b4b4b4;font-size:2.13cqw;letter-spacing:.005em;font-weight:550;margin:2.4cqw 1.55cqw .8cqw}
+.hw-rail button{display:flex;align-items:center;gap:1cqw;padding:0 1.25cqw;height:7cqw;text-align:left;border-radius:6cqw;font-size:2.53cqw}
+.hw-rail button:hover{background:#ffffff12}
+.hw-rail svg{width:3.15cqw;height:3.15cqw;flex:none;color:currentColor}
+.hw-rail button[aria-pressed=true],.hw-app .hw-row[aria-pressed=true]{background:var(--ink);color:var(--base)}
+.hw-rail button[aria-pressed=true] svg{color:currentColor}
+.hw-model{padding:0 1cqw 2.8cqw;margin-top:auto;font-size:2.07cqw;color:#bfbfbf;line-height:1.38}
+.hw-model b{display:block;color:#f2f2f2;font-size:2.3cqw}
+.hw-detail{display:grid;grid-template-rows:8.25cqw 1fr;min-height:0}
+.hw-title,.hw-action,.hw-period,.hw-state,.hw-settings label{display:flex;align-items:center}
+.hw-title{padding:0 2.3cqw;background:var(--surface);border-bottom:1px solid #ffffff15;justify-content:space-between;font-size:3cqw;letter-spacing:-.04em}
+.hw-title span{color:#bdbdbd;font-size:2.33cqw}
+.hw-body{padding:1.75cqw 2cqw 2cqw;display:flex;flex-direction:column;gap:1.3cqw;min-height:0}
+.hw-card{border-radius:var(--radius);background:var(--surface);box-shadow:inset 0 0 0 1px #ffffff1a;min-width:0}
+.hw-state{gap:1.25cqw;height:6.24cqw;padding:0 1.7cqw;font-size:2.42cqw;white-space:nowrap}
+.hw-state i{height:3.4cqw;width:3.4cqw;display:grid;place-items:center;border-radius:50%;color:#131313;font-weight:800;font-size:2.45cqw;font-style:normal}
+.hw-state span{color:#bbb;margin-left:auto}
+.hw-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15cqw}
+.hw-stats .hw-card{height:10.65cqw;padding:1.1cqw 1.4cqw;display:flex;flex-direction:column;justify-content:space-between;line-height:1.06}
+.hw-stats span{font-size:2.24cqw;color:#ddd;white-space:nowrap}
+.hw-stats b{font-size:3.72cqw;letter-spacing:-.035em}
+.hw-stats i,.hw-core i{height:.73cqw;background:linear-gradient(90deg,var(--hw-tone) var(--hw-fill),#ffffff16 var(--hw-fill));border-radius:99px}
+.hw-period{justify-content:space-between;height:5cqw;font-size:2.65cqw}
+.hw-period>div{display:flex;align-items:center;background:#303030;padding:.28cqw;border-radius:1cqw}
+.hw-period button{min-width:11.6cqw;border-radius:.8cqw;font-size:2.27cqw;height:4.8cqw}
+.hw-period button:hover{background:#ffffff15}
+.hw-period button[aria-pressed=true]{background:#eee;color:#111}
+.hw-plots,.hw-pair{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15cqw;min-height:0}
+.hw-plots,.hw-chart{flex:1}
+.hw-chart{display:grid;grid-template-rows:auto 1fr;gap:1cqw;min-height:0;padding:1.4cqw 1.52cqw}
+.hw-chart b{font-size:2.34cqw}
+.hw-chart svg{display:block;width:100%;height:100%;min-height:0;overflow:visible}
+.hw-chart polyline{stroke-width:1.55px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.hw-cluster{padding:1.6cqw;--hw-tone:#f7f7f7}
+.hw-cluster.hw-e{--hw-tone:#aaa}
+.hw-cluster b{font-size:2.55cqw}
+.hw-freq{font-size:2.8cqw;color:var(--hw-tone);margin:1cqw 0}
+.hw-core{display:grid;grid-template-columns:4cqw 1fr 7.5cqw;align-items:center;gap:.7cqw;font-size:2.1cqw;height:3.24cqw}
+.hw-core i{height:1.2cqw}
+.hw-core span:last-child{text-align:right}
+.hw-app .hw-row{display:grid;grid-template-columns:36% 19% 23% 22%;height:6cqw;align-items:center;text-align:right;font-size:2.4cqw;padding:0 1.5cqw;white-space:nowrap;line-height:1.12;border-radius:1cqw}
+.hw-app button.hw-row:hover{background:#fff2}
+.hw-app .hw-row[aria-pressed=true]:hover{background:#ddd}
+.hw-app .hw-columns{height:4cqw;color:#bbb;font-weight:500}
+.hw-row span:first-child{text-align:left}
+.hw-action{height:6cqw;justify-content:space-between;font-size:2.55cqw}
+.hw-action button{height:5.8cqw;background:#424242;padding:0 1.85cqw;border-radius:6cqw;font-size:2.35cqw}
+.hw-action button:hover{background:#505050}
+.hw-settings{padding:1.7cqw 2cqw}
+.hw-settings .hw-action{font-size:3cqw}
+.hw-settings .hw-action button{width:9cqw;height:5.3cqw;position:relative;border-radius:6cqw;background:#666}
+.hw-settings .hw-action button[aria-checked=true]{background:white}
+.hw-settings button:after{content:"";position:absolute;left:.48cqw;top:.48cqw;height:4.34cqw;width:4.34cqw;border-radius:50%;background:white}
+.hw-settings button[aria-checked=true]:after{left:4.18cqw;background:#161616}
+.hw-settings label{font-size:2.4cqw;gap:1cqw;white-space:nowrap;color:#eee;margin:1.9cqw 0}
+.hw-settings label b{min-width:6cqw;text-align:right}
+.hw-app .hw-settings input[type=range]{appearance:auto;-webkit-appearance:auto;flex:1;min-width:0;width:16cqw;background:none;accent-color:white;margin:0;padding:0;height:6cqw}
+.hw-feedback{font-size:2.45cqw;margin:1cqw 0;color:#bbb}
+@container (max-width:440px){
+ .hw-rail button{height:8cqw;font-size:2.96cqw;justify-content:center;padding:0}
+ .hw-rail svg{display:none}
+ .hw-label,.hw-model,.hw-model b,.hw-title span{font-size:2.48cqw}
+ .hw-title{font-size:3.34cqw}
+ .hw-stats span,.hw-period button,.hw-core,.hw-action button,.hw-settings label{font-size:2.65cqw}
+ .hw-state,.hw-chart b,.hw-action,.hw-app .hw-row,.hw-feedback{font-size:2.82cqw}
+ .hw-model{padding-inline:0;text-align:center}
+ .hw-stats b{font-size:4.13cqw}
+ .hw-period button{min-width:13cqw;height:5.8cqw}
+ .hw-chart polyline{stroke-width:1.15px}
+}
